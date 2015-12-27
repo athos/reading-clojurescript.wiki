@@ -18,6 +18,7 @@ ClojureScriptビルド機能のAPIである [[cljs.build.api/build]] から読�
 - REPLの仕組み
     - 特にbrowser REPLの実現方法
 - ClojureScriptブートストラップの仕組み
+- JS interopの仕組み
 - 他ツールとのインターフェース仕様
 - マクロ展開ステップ
 - 実装の理解
