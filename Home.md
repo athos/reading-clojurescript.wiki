@@ -1,10 +1,10 @@
 # Reading ClojureScript
 
 ## 概要
-"Reading Clojure" はClojureのソースコードを読み、コンパイラやライブラリ、それらで利用されるデータ構造についての理解を深めるためのプロジェクトです。
+"Reading ClojureScript" はClojureのソースコードを読み、コンパイラやライブラリ、それらで利用されるデータ構造についての理解を深めるためのプロジェクトです。
 
 ## スタート
-ClojureScriptビルド機能のAPIである [[cljs.build.api/build]] から読み進めます。
+ClojureScriptビルド機能のAPIである [[cljs.build.api/build|clojure/cljs/build/api.clj/build]] から読み進めます。
 
 ## ターゲット
 コードリーディングのターゲットは[ClojureScript](https://github.com/clojure/clojurescript) 1.7.189です。
