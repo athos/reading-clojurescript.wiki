@@ -5,11 +5,11 @@ ClojureScriptコードをコンパイルするのに必要な情報を保持す�
 環境はアトムにくるまれたマップ。マップに含まれる主要なキーとしては以下がある：
 
 - :options - 付加的な情報を保持するマップ
-- :js-dependency-index - [[cljs.js-deps/js-dependency-index|clojure/cljs/js_deps.cljc/js-dependency-index]] の結果を保持する
+- :js-dependency-index - [[cljs.js-deps/js-dependency-index|clojure/cljs/js_deps.cljc/js_dependency_index]] の結果を保持する
 - :cljs.analyzer/constant-table - 定数値(今はキーワードのみ)からIDへのマップ
 - :cljs.analyzer/namespaces - 名前空間の名前を表すシンボルから名前空間へのマップ
 - :cljs.compiler/compiled-cljs - コンパイルの中間データのキャッシュ
 - :cljs.closure/compiled-cljs - 各JSファイル(パス名)からマップ `{:file .. :provides .. :requires ..}` のキャッシュ
 
 ## 調べるもの
-- [[cljs.js-deps/js-dependency-index|clojure/cljs/js_deps.cljc/js-dependency-index]]
+- [[cljs.js-deps/js-dependency-index|clojure/cljs/js_deps.cljc/js_dependency_index]]
