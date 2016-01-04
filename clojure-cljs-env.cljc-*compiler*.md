@@ -1,3 +1,6 @@
+## 名前
+`cljs.env/*compiler*`
+
 ## 概要
 ClojureScriptコードをコンパイルするのに必要な情報を保持するための環境。
 
@@ -13,3 +16,6 @@ ClojureScriptコードをコンパイルするのに必要な情報を保持す�
 
 ## 調べるもの
 - [[cljs.js-deps/js-dependency-index|clojure/cljs/js_deps.cljc/js_dependency_index]]
+
+## 参照元
+- [[cljs.build.api/build|clojure/cljs/build/api.clj/build]]
