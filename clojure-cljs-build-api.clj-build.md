@@ -6,6 +6,6 @@
 
 ## 調べるもの
 - [[cljs.env/*compiler*|clojure/cljs/env.cljc/*compiler*]]
-- [[cljs.env/default-compiler-env|clojure/cljs/env.cljc/default-compiler-env]]
+- [[cljs.env/default-compiler-env|clojure/cljs/env.cljc/default_compiler_env]]
 - [[cljs.analyzer/*cljs-warning-handlers*|clojure/cljs/analyzer.cljc/*cljs_warning_handlers*]]
 - [[cljs.closure/build|clojure/cljs/closure.clj/build]]
