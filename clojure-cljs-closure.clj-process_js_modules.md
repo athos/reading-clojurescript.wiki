@@ -2,6 +2,15 @@
 `cljs.closure/process-js-modules`
 
 ## 概要
+JSで書かれた外部モジュールをGoogle Closureのモジュールに変換する。
+
+## 詳細
+ビルドオプションの`:foreign-libs`に指定されたモジュールのうち、`:module-type`が指定したものを対象に変換処理をする。
+変換したモジュールをファイルに書き出し、ビルドオプションを更新する：
+- モジュールを`:libs`に追加する
+- モジュールを`:foreign-libs`から除く
+
+また、コンパイル環境([[*compiler*|clojure/cljs/env.cljc/*compiler*]])にモジュールをインデックスする。
 
 ## 調べるもの
 - [[cljs.closure/can-convert-commonjs?|clojure/cljs/closure.clj/can_convert_commonjs?]]
