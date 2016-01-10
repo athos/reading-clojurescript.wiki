@@ -14,3 +14,4 @@
 
 ## 参照元
 - [[cljs.closure/add-implicit-options|clojure/cljs/closure.clj/add_implicit_options]]
+- [[cljs.repl/default-special-fns|clojure/cljs/repl.cljc/default_special_fns]]
