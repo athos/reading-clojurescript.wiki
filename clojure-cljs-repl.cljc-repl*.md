@@ -23,7 +23,7 @@
 - [[cljs.repl/-setup|clojure/cljs/repl.cljc/_setup]]
 - [[cljs.repl/evaluate-form|clojure/cljs/repl.cljc/evaluate_form]]
 - [[cljs.repl/create-ns|clojure/cljs/repl.cljc/create_ns]]
-- [[cljs.analyzer/resolve-symbol|clojure/cljs/analyzer.cljc/resolze_symbol]]
+- [[cljs.analyzer/resolve-symbol|clojure/cljs/analyzer.cljc/resolve_symbol]]
 - [[cljs.tagged-literals/*cljs-data-readers*|clojure/cljs/tagged_literals.cljc/*cljs_data_readers*]]
 - [[cljs.analyzer/get-namespace|clojure/cljs/analyzer.cljc/get_namespace]]
 - [[cljs.analyzer/analyze-source|clojure/cljs/analyzer.cljc/analyze_source]]
