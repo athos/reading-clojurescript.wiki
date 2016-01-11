@@ -23,3 +23,4 @@ ClojureScriptコードをコンパイルするのに必要な情報を保持す�
 - [[cljs.closure/process-js-modules|clojure/cljs/closure.clj/process_js_modules]]
 - [[cljs.repl/repl*|clojure/cljs/repl.cljc/repl*]]
 - [[cljs.repl/default-special-fns|clojure/cljs/repl.cljc/default_special_fns]]
+- [[cljs.analyzer/get-namespace|clojure/cljs/analyzer.cljc/get_namespace]]
