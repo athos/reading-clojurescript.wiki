@@ -4,7 +4,7 @@
 ## 概要
 
 ## 調べるもの
-- [[cljs.analyzer/resolve-var|clojure/cljs/analyzer.cljc/resolze_var]]
+- [[cljs.analyzer/resolve-var|clojure/cljs/analyzer.cljc/resolve_var]]
 - [[cljs.analyzer/*cljs-ns*|clojure/cljs/analyzer.cljc/*cljs_ns*]]
 
 ## 参照元
