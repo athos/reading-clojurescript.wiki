@@ -4,7 +4,7 @@
 ## 概要
 
 ## 調べるもの
-- [[cljs.analyzer/implicit-nses|clojure/cljs/analyzer.cljc/implict_nses]]
+- [[cljs.analyzer/implicit-nses|clojure/cljs/analyzer.cljc/implicit_nses]]
 - [[cljs.env/*compiler*|clojure/cljs/env.cljc/*compiler*]]
 - [[cljs.util/ns->source|clojure/cljs/util.cljc/ns__GT_source]]
 - [[cljs.analyzer/warning|clojure/cljs/analyzer.cljc/warning]]
