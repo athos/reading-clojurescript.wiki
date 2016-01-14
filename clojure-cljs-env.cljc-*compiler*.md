@@ -25,3 +25,4 @@ ClojureScriptコードをコンパイルするのに必要な情報を保持す�
 - [[cljs.repl/default-special-fns|clojure/cljs/repl.cljc/default_special_fns]]
 - [[cljs.analyzer/get-namespace|clojure/cljs/analyzer.cljc/get_namespace]]
 - [[cljs.analyzer/resolve-var|clojure/cljs/analyzer.cljc/resolve_var]]
+- [[cljs.analyzer/confirm-ns|clojure/cljs/analyzer.cljc/confirm_ns]]
