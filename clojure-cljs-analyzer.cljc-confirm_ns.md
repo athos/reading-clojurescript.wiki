@@ -2,6 +2,10 @@
 `cljs.analyzer/confirm-ns`
 
 ## 概要
+第一引数に与えられた環境で、第二引数の名前空間名(エイリアスの場合もある)が解決できることをチェックする。
+
+## 詳細
+名前空間名を解決できなければ警告を出す。
 
 ## 調べるもの
 - [[cljs.analyzer/implicit-nses|clojure/cljs/analyzer.cljc/implicit_nses]]
