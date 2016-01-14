@@ -12,3 +12,4 @@
 
 ## 参照元
 - [[cljs.build.api/build|clojure/cljs/build/api.clj/build]]
+- [[cljs.analyzer/warning|clojure/cljs/analyzer.cljc/warning]]
