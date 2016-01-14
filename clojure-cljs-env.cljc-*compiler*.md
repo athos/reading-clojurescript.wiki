@@ -26,3 +26,4 @@ ClojureScriptコードをコンパイルするのに必要な情報を保持す�
 - [[cljs.analyzer/get-namespace|clojure/cljs/analyzer.cljc/get_namespace]]
 - [[cljs.analyzer/resolve-var|clojure/cljs/analyzer.cljc/resolve_var]]
 - [[cljs.analyzer/confirm-ns|clojure/cljs/analyzer.cljc/confirm_ns]]
+- [[cljs.analyzer/core_name?|clojure/cljs/analyzer.cljc/core_name?]]
