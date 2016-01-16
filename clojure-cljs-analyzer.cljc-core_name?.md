@@ -1,5 +1,5 @@
 ## 名前
-`cljs.analyzer/core_name?`
+`cljs.analyzer/core-name?`
 
 ## 概要
 第二引数に渡されたシンボルが`cljs.core`で定義されているものかどうかを返す。
