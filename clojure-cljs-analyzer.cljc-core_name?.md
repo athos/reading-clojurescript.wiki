@@ -2,6 +2,7 @@
 `cljs.analyzer/core_name?`
 
 ## 概要
+第二引数に渡されたシンボルが`cljs.core`で定義されているものかどうかを返す。
 
 ## 調べるもの
 - [[cljs.env/*compiler*|clojure/cljs/env.cljc/*compiler*]]
