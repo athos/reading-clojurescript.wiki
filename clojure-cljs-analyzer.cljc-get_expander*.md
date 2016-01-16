@@ -2,6 +2,7 @@
 `cljs.analyzer/get-expander*`
 
 ## 概要
+第一引数に渡されたシンボルが表すマクロの展開子を返す。
 
 ## 調べるもの
 - [[cljs.analyzer/excluded?|clojure/cljs/analyzer.cljc/excluded?]]
