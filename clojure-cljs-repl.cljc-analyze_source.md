@@ -5,7 +5,7 @@
 引数に渡されたディレクトリに含まれるすべての`.cljs`ファイルと`.cljs`ファイルを解析する。
 
 ## 詳細
-解析結果は、コンパイル環境の`cljs.analyzer/namespaces`に追加される。
+解析結果は、コンパイル環境の`:cljs.analyzer/namespaces`に追加される。
 
 ## 調べるもの
 - [[cljs.compiler/cljs-files-in|clojure/cljs/compiler.cljc/cljs_files_in]]
