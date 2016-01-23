@@ -26,7 +26,7 @@
 - [[cljs.analyzer/resolve-symbol|clojure/cljs/analyzer.cljc/resolve_symbol]]
 - [[cljs.tagged-literals/*cljs-data-readers*|clojure/cljs/tagged_literals.cljc/*cljs_data_readers*]]
 - [[cljs.analyzer/get-namespace|clojure/cljs/analyzer.cljc/get_namespace]]
-- [[cljs.analyzer/analyze-source|clojure/cljs/analyzer.cljc/analyze_source]]
+- [[cljs.repl/analyze-source|clojure/cljs/repl.cljc/analyze_source]]
 - [[cljs.closure/watch|clojure/cljs/closure.clj/watch]]
 - [[cljs.env/*compiler*|clojure/cljs/env.cljc/*compiler*]]
 - [[cljs.repl/-tear-down|clojure/cljs/repl.cljc/_tear_down]]
