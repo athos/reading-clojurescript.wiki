@@ -1,5 +1,5 @@
 ## 名前
-`cljs.analyzer/analyze-source`
+`cljs.repl/analyze-source`
 
 ## 概要
 
