@@ -33,3 +33,4 @@ ClojureScriptコードをコンパイルするのに必要な情報を保持す�
 - [[cljs.analyzer/core-name?|clojure/cljs/analyzer.cljc/core_name?]]
 - [[cljs.analyzer/excluded?|clojure/cljs/analyzer.cljc/excluded?]]
 - [[cljs.analyzer/used?|clojure/cljs/analyzer.cljc/used?]]
+- [[cljs.compiler/with-core-cljs|clojure/cljs/compiler.cljc/with_core_cljs]]
