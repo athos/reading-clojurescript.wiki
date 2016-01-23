@@ -2,6 +2,7 @@
 `cljs.compiler/with-core-cljs`
 
 ## 概要
+`cljs.core`をあらかじめロードした状態でボディを評価する。
 
 ## 調べるもの
 - [[cljs.env/*compiler*|clojure/cljs/env.cljc/*compiler*]]
