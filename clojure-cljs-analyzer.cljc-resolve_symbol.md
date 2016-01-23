@@ -2,6 +2,7 @@
 `cljs.analyzer/resolve-symbol`
 
 ## 概要
+[[cljs.analyzer/resolve-var|clojure/cljs/analyzer.cljc/resolve_var]]によって現在の名前空間で解決したシンボルを返す。
 
 ## 調べるもの
 - [[cljs.analyzer/resolve-var|clojure/cljs/analyzer.cljc/resolve_var]]
