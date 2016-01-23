@@ -11,6 +11,10 @@ ClojureScriptコードをコンパイルするのに必要な情報を保持す�
 - :js-dependency-index - [[cljs.js-deps/js-dependency-index|clojure/cljs/js_deps.cljc/js_dependency_index]] の結果を保持する
 - :cljs.analyzer/constant-table - 定数値(今はキーワードのみ)からIDへのマップ
 - :cljs.analyzer/namespaces - 名前空間の名前を表すシンボルから名前空間へのマップ
+    - 名前空間は以下のキーを含むマップ
+        - :uses - この名前空間が`:require`している名前空間？
+        - :imports - この名前空間が`:imports`している名前空間？
+        - :defs - この名前空間で定義されているVar？
 - :cljs.compiler/compiled-cljs - コンパイルの中間データのキャッシュ
 - :cljs.closure/compiled-cljs - 各JSファイル(パス名)からマップ `{:file .. :provides .. :requires ..}` のキャッシュ
 
