@@ -11,3 +11,4 @@
 
 ## 参照元
 - [[cljs.repl/repl*|clojure/cljs/repl.cljc/repl*]]
+- [[cljs.analyzer/resolve-symbol|clojure/cljs/analyzer.cljc/resolve_symbol]]
