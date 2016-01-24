@@ -35,3 +35,4 @@ ClojureScriptコードをコンパイルするのに必要な情報を保持す�
 - [[cljs.analyzer/used?|clojure/cljs/analyzer.cljc/used?]]
 - [[cljs.compiler/with-core-cljs|clojure/cljs/compiler.cljc/with_core_cljs]]
 - [[cljs.repl/load-namespace|clojure/cljs/repl.cljc/load_namespace]]
+- [[cljs.closure/add-dependencies|clojure/cljs/closure.clj/add_dependencies]]
