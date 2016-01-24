@@ -1,5 +1,5 @@
 ## 名前
-`cljs.js-deps/-require`
+`cljs.js-deps/-requires`
 
 ## 概要
 JavaScriptが`require`する名前空間のリストを返す。[[cljs.js-deps/IJavaScript|clojure/cljs/js_deps.cljc/IJavaScript]]プロトコルのメソッドの1つ。
