@@ -9,3 +9,4 @@ JavaScriptが`require`する名前空間のリストを返す。[[cljs.js-deps/I
 
 ## 参照元
 - [[cljs.closure/add-dependencies|clojure/cljs/closure.clj/add_dependencies]]
+- [[cljs.closure/cljs-dependencies|clojure/cljs/closure.clj/cljs_dependencies]]
