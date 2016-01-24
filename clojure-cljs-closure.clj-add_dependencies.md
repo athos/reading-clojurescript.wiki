@@ -4,7 +4,7 @@
 ## 概要
 
 ## 調べるもの
-- [[cljs.js-deps/-require|clojure/cljs/js_deps.cljc/_require]]
+- [[cljs.js-deps/-require|clojure/cljs/js_deps.cljc/_requires]]
 - [[cljs.closure/cljs-dependencies|clojure/cljs/closure.clj/cljs_dependencies]]
 - [[cljs.closure/js-dependencies|clojure/cljs/closure.clj/js_dependencies]]
 - [[cljs.js-deps/-provides|clojure/cljs/js_deps.cljc/_provides]]
