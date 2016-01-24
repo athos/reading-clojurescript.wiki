@@ -9,3 +9,4 @@
 
 ## 参照元
 - [[cljs.analyzer/confirm-ns|clojure/cljs/analyzer.cljc/confirm_ns]]
+- [[cljs.closure/add-dependencies|clojure/cljs/closure.clj/add_dependencies]]
