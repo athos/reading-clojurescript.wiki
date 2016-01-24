@@ -2,6 +2,7 @@
 `cljs.js-deps/find-classpath-lib`
 
 ## 概要
+クラスパス上にあるJS
 
 ## 調べるもの
 - [[cljs.js-deps/library-graph-node|clojure/cljs/js_deps.cljc/library_graph_node]]
