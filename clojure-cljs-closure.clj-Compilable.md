@@ -21,3 +21,8 @@
 ## 調べるもの
 - [[cljs.closure/compile-file|clojure/cljs/closure.clj/compile_file]]
 - [[cljs.closure/compile-dir|clojure/cljs/closure.clj/compile_dir]]
+- [[cljs.compiler/find-root-sources|clojure/cljs/compiler.cljc/find_root_sources]]
+- [[cljs.compiler/find-source|clojure/cljs/compiler.cljc/find_source]]
+- [[cljs.closure/find-jar-sources|clojure/cljs/closure.clj/find_jar_sources]]
+- [[cljs.closure/compile-form-seq|clojure/cljs/closure.clj/compile_form_seq]]
+- [[cljs.analyzer/parse-ns|clojure/cljs/analyzer.cljc/parse_ns]]
